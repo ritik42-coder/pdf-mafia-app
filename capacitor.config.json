@@ -1,0 +1,21 @@
+{
+  "appId": "com.pdfmafia.app",
+  "appName": "PDF Mafia",
+  "webDir": "www",
+  "backgroundColor": "#0B0B0F",
+  "server": {
+    "url": "https://pdf-mafia.netlify.app/",
+    "errorPath": "error.html",
+    "androidScheme": "https",
+    "allowNavigation": ["pdf-mafia.netlify.app"]
+  },
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false
+  },
+  "plugins": {
+    "SystemBars": {
+      "insetsHandling": "disable"
+    }
+  }
+}
