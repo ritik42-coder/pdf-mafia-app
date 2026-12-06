@@ -3,5 +3,15 @@
   "category": "Tools",
   "videos": [
     "https:\/\/youtube.com\/shorts\/lnDhani0gHg?si=n5Ef9y5kVL4dybMT"
+  ],
+  "shortDescription": "All your PDF tools in one app: merge, compress, clean dark scans, OCR and edit.",
+  "description": "PDF Mafia is a simple, fast PDF toolbox for your phone. Open any PDF from WhatsApp, Files or Drive, choose PDF Mafia, and get everything you need in one place.\n\nWhat you can do:\n- Merge PDFs: join many PDF files into one, in the order you want.\n- Compress PDFs: make big files much smaller so they are easy to share and store.\n- Black to white: turn dark or black-background scanned notes into clean white pages that are easy to read and print.\n- OCR for notes: turn scanned notes into text you can search and copy.\n- Edit PDFs: add text, highlight lines, draw, and sign.\n\nMade for students, teachers and anyone who works with scanned notes and PDF files every day.\n\nHow it works:\n1. Open a PDF from WhatsApp, Files or Drive.\n2. Choose PDF Mafia.\n3. Pick a tool and tap Edit.\n4. Your finished file is saved to Downloads. Tap Open in the green message to see it.\n\nPDF Mafia has a dark, modern design that is comfortable to use at night.",
+  "accentColor": "#8F0F24",
+  "icon": "icon.png",
+  "screenshots": [
+    "screenshots\/shot1.jpg",
+    "screenshots\/shot2.jpg",
+    "screenshots\/shot3.jpg",
+    "screenshots\/shot4.jpg"
   ]
 }
